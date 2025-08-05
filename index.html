@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ali Yasser | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#" onclick="showSection('home')">Home</a></li>
+      <li><a href="#" onclick="showSection('about')">About Me</a></li>
+      <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+      <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Hello! I’m Ali Yasser, a Computer Engineering student at the German University in Cairo.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      A hardworking and ambitious Media Engineering and Technology student at the German University in Cairo (GUC). <br/>
+      Skilled in programming and multilingual communication. Looking for opportunities to gain practical experience and improve technical skills.
+    </p>
+
+    <h3>🎓 Education</h3>
+    <ul>
+      <li><strong>Bachelor’s in Media Engineering and Technology</strong> (Expected Graduation: 2027)</li>
+    </ul>
+
+    <h3>🌍 Semester Abroad – German International University (GIU), Berlin</h3>
+    <ul>
+      <li>Developed cross-cultural technical collaboration skills by engaging with international faculty and students.</li>
+      <li>Applied problem-solving and adaptability in a new academic setting, adjusting to different teaching methodologies.</li>
+      <li>Traveled to multiple European countries, gaining cultural exposure and broadening global perspectives.</li>
+    </ul>
+
+    <h3>🗣️ German Language Course – GIU Berlin</h3>
+    <ul>
+      <li>Completed A2 German (Deutsch 3 & 4) during a separate academic trip, enhancing communication skills.</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>🎮 Game Development – 'Attack on Titans' (Java)</h3>
+      <ul>
+        <li>Developed game mechanics in Java, including Titan movement, health points, and resource management.</li>
+        <li>Used SceneBuilder to design an intuitive GUI for better interaction.</li>
+        <li>Improved stability by debugging and reducing game errors.</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h3>💼 Internship Finder Website</h3>
+      <ul>
+        <li>Frontend project created during Software Engineering course.</li>
+        <li>Login functionality for students, companies, and SCAD (admin).</li>
+        <li>Used HTML, CSS, and JavaScript to build and style interfaces.</li>
+        <li>Collaborated with teammates for clean design and user-friendly layout.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p><i class="fas fa-phone"></i> 📞 01284783208</p>
+    <p><i class="fas fa-envelope"></i> ✉️ ali.yasserx77@gmail.com</p>
+    <p><i class="fab fa-linkedin"></i> 🔗 <a href="https://linkedin.com/in/Aliyasser71" target="_blank">LinkedIn</a></p>
+  </section>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll("section");
+      sections.forEach(section => {
+        section.style.display = "none";
+      });
+      document.getElementById(id).style.display = "block";
+    }
+
+    
+    window.onload = () => showSection('home');
+  </script>
+</body>
+</html>
